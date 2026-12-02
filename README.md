@@ -1,7 +1,6 @@
-# Final Fantasy Tactics Blender Importer
+[![BuyMeACoffee](https://img.shields.io/badge/BuyMeA-Coffee-tan.svg)](https://buymeacoffee.com/thenumbernine)<br>
 
-[![Donate via Stripe](https://img.shields.io/badge/Donate-Stripe-green.svg)](https://buy.stripe.com/00gbJZ0OdcNs9zi288)<br>
-[![Donate via Bitcoin](https://img.shields.io/badge/Donate-Bitcoin-green.svg)](bitcoin:37fsp7qQKU8XoHZGRQvVzQVP8FrEJ73cSJ)<br>
+# Final Fantasy Tactics Blender Importer
 
 ![example](example.png)
 
@@ -32,7 +31,7 @@ Each collection contains a 3D mesh with textured and untextured polygons.
 
 ![example_pal](example_pal.png)
 
-The 3D mesh contains a material per palette.  These materials are made of a image texture node of the 4-bpp indexed color image, 
+The 3D mesh contains a material per palette.  These materials are made of a image texture node of the 4-bpp indexed color image,
 which connects into an image texture node of the 16-pixels-wide RGBA palette texture,
 which finally connects into the BSDF shader.
 
@@ -46,7 +45,7 @@ These custom attributes can be accessed from 'Geometry Nodes' -> 'Face' -> scrol
 Each collection also contains the 3 directional lights' colors are imported as sun lights.
 The directions are still meh.
 
-Each collection also contains a light representing the map ambient light.  It's a sun light too for now, but I know sun light is directional, idk where to set ambient-light in materials in blender... 
+Each collection also contains a light representing the map ambient light.  It's a sun light too for now, but I know sun light is directional, idk where to set ambient-light in materials in blender...
 
 The background is imported as a sphere around the map, with gradient material.
 
